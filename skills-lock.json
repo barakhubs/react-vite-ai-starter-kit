@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "skills": {
+    "frontend-design": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "note": "Install via: npx skills install frontend-design"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "note": "Install via: npx skills install vercel-react-best-practices"
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "note": "Install via: npx skills install web-design-guidelines"
+    },
+    "playwright-cli": {
+      "source": "microsoft/playwright-cli",
+      "sourceType": "github",
+      "note": "Install via: npx skills install playwright-cli"
+    },
+    "shadcn": {
+      "source": "shadcn/ui",
+      "sourceType": "github",
+      "note": "Install via: npx skills install shadcn"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "note": "Install via: npx skills install find-skills"
+    },
+    "skill-creator": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "note": "Install via: npx skills install skill-creator"
+    },
+    "atlassian-capture-tasks": {
+      "source": "atlassian/skills",
+      "sourceType": "plugin",
+      "note": "Available via Atlassian Claude Code plugin — capture-tasks-from-meeting-notes"
+    },
+    "atlassian-status-report": {
+      "source": "atlassian/skills",
+      "sourceType": "plugin",
+      "note": "Available via Atlassian Claude Code plugin — generate-status-report"
+    },
+    "atlassian-spec-to-backlog": {
+      "source": "atlassian/skills",
+      "sourceType": "plugin",
+      "note": "Available via Atlassian Claude Code plugin — spec-to-backlog"
+    },
+    "atlassian-triage-issue": {
+      "source": "atlassian/skills",
+      "sourceType": "plugin",
+      "note": "Available via Atlassian Claude Code plugin — triage-issue"
+    },
+    "figma-use": {
+      "source": "figma/official-plugin",
+      "sourceType": "plugin",
+      "note": "MANDATORY before use_figma calls. Load via /figma-use"
+    },
+    "figma-generate-design": {
+      "source": "figma/official-plugin",
+      "sourceType": "plugin",
+      "note": "For pushing pages/layouts from code into Figma. Load via /figma-generate-design"
+    },
+    "figma-generate-library": {
+      "source": "figma/official-plugin",
+      "sourceType": "plugin",
+      "note": "For building design systems and components in Figma. Load via /figma-generate-library"
+    },
+    "figma-code-connect": {
+      "source": "figma/official-plugin",
+      "sourceType": "plugin",
+      "note": "For mapping Figma components to code. Load via /figma-code-connect"
+    }
+  }
+}
